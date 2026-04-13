@@ -1,0 +1,141 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* Card */
+
+.weather-card{
+    width:360px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 25px 50px rgba(0,0,0,0.3);
+    color:#fff;
+    text-align:center;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Search */
+#search{
+    width: 40%;
+    cursor: pointer;
+    color: #fff;
+    background-color: #203a43;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    height: 30px;
+    
+}
+#search:hover{
+     transition: 1ms;
+    transform: scale(1.08, 1.08);
+}
+.search-box{
+    display:flex;
+    align-items:center;
+    background:rgba(255,255,255,0.1);
+    padding:12px 15px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:#fff;
+    font-size:14px;
+}
+
+.search-box input::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+
+/* City */
+
+.city{
+    font-size:26px;
+    font-weight:600;
+}
+
+/* Date */
+
+.date{
+    font-size:14px;
+    opacity:0.7;
+    margin-bottom:20px;
+}
+
+/* Icon */
+
+.icon{
+    font-size:70px;
+    margin:10px 0;
+}
+
+/* Temp */
+
+.temp{
+    font-size:60px;
+    font-weight:700;
+}
+
+/* Status */
+
+.status{
+    font-size:18px;
+    opacity:0.8;
+    margin-bottom:25px;
+}
+
+/* UL Design */
+
+.weather-details{
+    list-style:none;
+    margin-top:10px;
+}
+
+.weather-details li{
+    display:flex;
+    justify-content:space-between;
+    padding:12px 15px;
+    margin-bottom:10px;
+    border-radius:12px;
+    background:rgba(255,255,255,0.08);
+    transition:0.3s;
+}
+
+.weather-details li:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+.label{
+    font-size:14px;
+    opacity:0.7;
+}
+
+.value{
+    font-weight:600;
+}
+
+
